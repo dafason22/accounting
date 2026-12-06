@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Imara Accounting & Consultancy | Dar es Salaam</title>
+<meta name="description" content="Accounting, tax, audit and business consultancy for growing companies in Tanzania.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f6f0e4;--cream2:#ece3d0;--ink:#16140f;--ink2:#4a463c;--orange:#c2571a;--orange2:#a54713;--line:#d9ceb6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;font-weight:600}
+img{max-width:100%;display:block;background:var(--cream2)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+section{padding:84px 0}
+.eyebrow{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);font-weight:600;margin-bottom:12px}
+h2{font-size:clamp(1.8rem,3.6vw,2.6rem);margin-bottom:16px}
+.lead{color:var(--ink2);max-width:640px}
+.btn{display:inline-block;background:var(--orange);color:#fff;padding:13px 30px;border-radius:50px;font-weight:600;font-size:.95rem;border:0;cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--orange2)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--cream)}
+
+/* nav */
+header{position:sticky;top:0;z-index:50;background:rgba(246,240,228,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{font-family:Fraunces,serif;font-size:1.35rem;font-weight:700}
+.logo span{color:var(--orange)}
+nav ul{display:flex;gap:28px;list-style:none;font-size:.93rem;font-weight:500}
+nav a:hover{color:var(--orange)}
+.menu{display:none;background:none;border:0;font-size:1.7rem;cursor:pointer;color:var(--ink)}
+
+/* hero */
+.hero{padding:70px 0 90px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center}
+.hero h1{font-size:clamp(2.3rem,5vw,3.8rem);margin-bottom:20px}
+.hero h1 em{color:var(--orange);font-style:normal}
+.hero p{color:var(--ink2);font-size:1.08rem;margin-bottom:30px;max-width:520px}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+.hero-img{position:relative}
+.hero-img img{width:100%;height:520px;object-fit:cover;border-radius:6px}
+.badge{position:absolute;left:-22px;bottom:34px;background:var(--ink);color:var(--cream);padding:18px 22px;border-radius:4px;max-width:210px}
+.badge b{display:block;font-family:Fraunces,serif;font-size:1.9rem;color:#f0a874}
+.badge small{font-size:.82rem;opacity:.85}
+
+/* stats */
+.stats{background:var(--ink);color:var(--cream);padding:46px 0}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.stats b{font-family:Fraunces,serif;font-size:2.3rem;color:#f0a874;display:block}
+.stats span{font-size:.9rem;opacity:.8}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.about-imgs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.about-imgs img{width:100%;height:300px;object-fit:cover;border-radius:6px}
+.about-imgs img:nth-child(2){margin-top:40px}
+.about p{color:var(--ink2);margin-bottom:16px}
+.ticks{list-style:none;margin-top:20px}
+.ticks li{padding-left:28px;position:relative;margin-bottom:10px;font-weight:500}
+.ticks li:before{content:"✓";position:absolute;left:0;color:var(--orange);font-weight:700}
+
+/* services */
+.services{background:var(--cream2)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.card{background:var(--cream);border:1px solid var(--line);border-radius:6px;padding:30px 26px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(22,20,15,.08)}
+.card .num{font-family:Fraunces,serif;color:var(--orange);font-size:1.1rem;font-weight:700;margin-bottom:10px}
+.card h3{font-size:1.25rem;margin-bottom:10px}
+.card p{color:var(--ink2);font-size:.95rem}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:44px}
+.step{border-top:3px solid var(--orange);padding-top:18px}
+.step b{font-family:Fraunces,serif;font-size:2rem;color:var(--line);display:block}
+.step h3{font-size:1.1rem;margin:4px 0 8px}
+.step p{font-size:.93rem;color:var(--ink2)}
+
+/* banner */
+.banner{position:relative;color:#fff;padding:100px 0;background:#2a251c url("https://images.unsplash.com/photo-1521790797524-b2497295b8a0?auto=format&fit=crop&w=1600&q=75") center/cover}
+.banner:before{content:"";position:absolute;inset:0;background:rgba(22,20,15,.72)}
+.banner .wrap{position:relative;max-width:760px;text-align:center}
+.banner h2{margin-bottom:18px}
+.banner p{opacity:.9;margin-bottom:28px}
+
+/* team */
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.member img{width:100%;height:330px;object-fit:cover;object-position:top;border-radius:6px;margin-bottom:14px}
+.member h3{font-size:1.1rem}
+.member span{color:var(--orange);font-size:.85rem;font-weight:600}
+.member p{font-size:.88rem;color:var(--ink2);margin-top:6px}
+
+/* testimonials */
+.testi{background:var(--cream2)}
+.t-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.t{background:var(--cream);padding:28px;border-radius:6px;border:1px solid var(--line)}
+.t p{font-size:.97rem;margin-bottom:20px}
+.who{display:flex;align-items:center;gap:12px}
+.who img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:center 20%}
+.who b{display:block;font-size:.93rem}
+.who small{color:var(--ink2)}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px}
+.info p{margin-bottom:16px;color:var(--ink2)}
+.info b{color:var(--ink);display:block}
+form{display:grid;gap:14px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+input,select,textarea{width:100%;padding:13px 14px;border:1px solid var(--line);background:#fbf8f0;border-radius:4px;font:inherit;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--orange);border-color:transparent}
+textarea{min-height:130px;resize:vertical}
+
+footer{background:var(--ink);color:var(--cream);padding:50px 0 26px}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:30px;border-bottom:1px solid #3a352a}
+footer p,footer li{font-size:.9rem;opacity:.75}
+footer ul{list-style:none}
+footer li{margin-bottom:8px}
+footer h4{margin-bottom:12px;font-size:.95rem}
+.copy{padding-top:22px;font-size:.82rem;opacity:.6;text-align:center}
+
+@media(max-width:900px){
+ .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+ .cards,.t-grid{grid-template-columns:1fr 1fr}
+ 
+ .steps{grid-template-columns:1fr 1fr}
+ .stats .wrap{grid-template-columns:1fr 1fr}
+ .hero-img img{height:380px}
+ .badge{left:12px}
+ .f-grid{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+ section{padding:60px 0}
+ .menu{display:block}
+ nav ul{display:none;position:absolute;top:70px;left:0;right:0;background:var(--cream);flex-direction:column;padding:20px 22px;gap:16px;border-bottom:1px solid var(--line)}
+ nav ul.open{display:flex}
+ .cards,.t-grid,.team-grid,.steps,.row{grid-template-columns:1fr}
+ .about-imgs img{height:220px}
+ .member img{height:380px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap nav">
+  <a href="#home" class="logo">Imara<span>.</span> Accounting</a>
+  <nav>
+   <ul id="menu">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#process">How we work</a></li>
+    <li><a href="#team">Team</a></li>
+    <li><a href="#contact">Contact</a></li>
+   </ul>
+  </nav>
+  <a href="#contact" class="btn" style="padding:10px 20px">Book a consultation</a>
+  <button class="menu" id="burger" aria-label="Menu">☰</button>
+ </div>
+</header>
+
+<section class="hero" id="home">
+ <div class="wrap hero-grid">
+  <div>
+   <div class="eyebrow">Accounting · Tax · Business Advisory</div>
+   <h1>Numbers you can <em>trust</em>, advice you can act on.</h1>
+   <p>We help small and growing businesses across Tanzania keep clean books, stay compliant with TRA, and make confident financial decisions. No jargon, no surprises, just clear and honest work from a team that picks up the phone.</p>
+   <div class="hero-btns">
+    <a href="#contact" class="btn">Get a free consultation</a>
+    <a href="#services" class="btn ghost">Our services</a>
+   </div>
+  </div>
+  <div class="hero-img">
+   <img src="https://images.unsplash.com/photo-1573166953836-06864dc70a21?auto=format&fit=crop&w=1000&q=75" alt="Accountant in a blazer working on her laptop" style="object-position:center 30%">
+   <div class="badge"><b>12+ yrs</b><small>helping Tanzanian businesses stay compliant and profitable</small></div>
+  </div>
+ </div>
+</section>
+
+<div class="stats">
+ <div class="wrap">
+  <div><b>350+</b><span>Active clients</span></div>
+  <div><b>12</b><span>Years of experience</span></div>
+  <div><b>1,800+</b><span>Tax returns filed</span></div>
+  <div><b>98%</b><span>Client retention</span></div>
+ </div>
+</div>
+
+<section class="about" id="about">
+ <div class="wrap about-grid">
+  <div class="about-imgs">
+   <img src="https://images.unsplash.com/photo-1615891081220-9116de3e1afd?auto=format&fit=crop&w=700&q=75" alt="Senior accountant smiling" style="object-position:center 25%">
+   <img src="https://images.unsplash.com/photo-1521790797524-b2497295b8a0?auto=format&fit=crop&w=700&q=75" alt="Handshake after agreeing a client engagement">
+  </div>
+  <div>
+   <div class="eyebrow">About us</div>
+   <h2>A finance team that works like part of your business</h2>
+   <p>Imara Accounting & Consultancy was started in Dar es Salaam by a small group of accountants who were tired of seeing business owners drown in paperwork and penalties. Today we support shops, schools, contractors, NGOs, farms and start-ups with the books, taxes and planning they need to grow.</p>
+   <p>We do not just hand you reports at the end of the month. We sit with you, explain what the numbers mean, point out where money is leaking, and help you plan the next step. Our clients say it feels like having a full finance department without the cost.</p>
+   <ul class="ticks">
+    <li>Certified professionals (CPA-T, ACCA and tax practitioners)</li>
+    <li>Fixed, transparent monthly pricing</li>
+    <li>Confidential handling of all your records</li>
+    <li>Answers in English and Kiswahili</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="services" id="services">
+ <div class="wrap">
+  <div class="eyebrow">What we do</div>
+  <h2>Services built around how businesses really run</h2>
+  <p class="lead">From the first receipt to the annual audit, we cover the full finance cycle so you can focus on customers and growth.</p>
+  <div class="cards">
+   <div class="card"><div class="num">01</div><h3>Bookkeeping & Accounting</h3><p>Daily and monthly recording of sales, expenses, payroll and bank reconciliations, with clear management reports you can actually read.</p></div>
+   <div class="card"><div class="num">02</div><h3>Tax Planning & Compliance</h3><p>VAT, PAYE, corporate income tax, withholding tax and TRA filings done on time, plus smart planning to legally keep your tax bill as low as possible.</p></div>
+   <div class="card"><div class="num">03</div><h3>Audit & Assurance</h3><p>Independent statutory and internal audits that give banks, investors and donors confidence in your financial statements.</p></div>
+   <div class="card"><div class="num">04</div><h3>Business Registration</h3><p>BRELA registration, TIN, business licences, NSSF and WCF setup. We handle the queues and paperwork from start to finish.</p></div>
+   <div class="card"><div class="num">05</div><h3>Business Consultancy</h3><p>Business plans, feasibility studies, cash flow forecasting and pricing reviews to help you make decisions with facts, not guesses.</p></div>
+   <div class="card"><div class="num">06</div><h3>Payroll & HR Support</h3><p>Accurate salary processing, payslips, statutory deductions and staff contracts so your team is paid right and on time.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="process">
+ <div class="wrap">
+  <div class="eyebrow">How we work</div>
+  <h2>Simple process, no surprises</h2>
+  <p class="lead">Getting started takes days, not weeks. Here is what working with us looks like.</p>
+  <div class="steps">
+   <div class="step"><b>01</b><h3>Free consultation</h3><p>We listen to your situation, review your current records and tell you honestly where you stand.</p></div>
+   <div class="step"><b>02</b><h3>Tailored proposal</h3><p>You receive a clear scope and a fixed monthly fee. No hidden charges, ever.</p></div>
+   <div class="step"><b>03</b><h3>Onboarding</h3><p>We set up your books, tidy up past records and agree on how you will share documents with us.</p></div>
+   <div class="step"><b>04</b><h3>Ongoing support</h3><p>Monthly reports, deadline reminders and regular check-ins to keep your business on track.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="banner">
+ <div class="wrap">
+  <h2>Stop worrying about deadlines and penalties</h2>
+  <p>Late filings and messy books cost businesses real money every year. Let a professional team take care of it, so you can spend your time where it matters: building your business.</p>
+  <a href="#contact" class="btn">Talk to an accountant</a>
+ </div>
+</section>
+
+<section id="team">
+ <div class="wrap">
+  <div class="eyebrow">Our people</div>
+  <h2>Meet the team behind your numbers</h2>
+  <p class="lead">Experienced, approachable and always ready to explain things in plain language.</p>
+  <div class="team-grid">
+   <div class="member"><img src="https://images.unsplash.com/photo-1594098882270-66ce9399b040?auto=format&fit=crop&w=600&q=75" alt="Managing partner" style="object-position:center 20%"><h3>Hamisi Mwakyusa</h3><span>Managing Partner, CPA</span><p>15 years in audit and tax advisory for SMEs and NGOs.</p></div>
+   <div class="member"><img src="https://images.unsplash.com/photo-1615891081220-9116de3e1afd?auto=format&fit=crop&w=600&q=75" alt="Head of tax" style="object-position:center 25%"><h3>Neema Kimaro</h3><span>Head of Tax</span><p>Specialist in VAT, corporate tax and TRA dispute resolution.</p></div>
+   <div class="member"><img src="https://images.unsplash.com/photo-1758611972678-bc3b29b4718f?auto=format&fit=crop&w=600&q=75" alt="Accounts manager" style="object-position:35% 20%"><h3>Zawadi Mushi</h3><span>Accounts Manager</span><p>Leads our bookkeeping and payroll team with sharp attention to detail.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="testi">
+ <div class="wrap">
+  <div class="eyebrow">Client stories</div>
+  <h2>What our clients say</h2>
+  <div class="t-grid">
+   <div class="t"><p>“Before Imara, I used to dread the end of every month. Now my books are always ready and TRA filings are never late. I finally understand my own profit.”</p><div class="who"><img src="https://images.unsplash.com/photo-1594098882270-66ce9399b040?auto=format&fit=crop&w=120&q=75" alt=""><div><b>Emmanuel Lyimo</b><small>Owner, retail hardware shop</small></div></div></div>
+   <div class="t"><p>“They helped us prepare audited accounts for our donors in record time. Professional, patient and very easy to work with.”</p><div class="who"><img src="https://images.unsplash.com/photo-1615891081220-9116de3e1afd?auto=format&fit=crop&w=120&q=75" alt=""><div><b>Agnes Mrema</b><small>Director, community NGO</small></div></div></div>
+   <div class="t"><p>“The business plan they wrote for us got our bank loan approved. Their advice on cash flow saved us from a costly mistake.”</p><div class="who"><img src="https://images.unsplash.com/photo-1758611972678-bc3b29b4718f?auto=format&fit=crop&w=120&q=75" alt=""><div><b>Salum Bakari</b><small>Founder, transport start-up</small></div></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="wrap contact-grid">
+  <div class="info">
+   <div class="eyebrow">Contact us</div>
+   <h2>Let’s talk about your business</h2>
+   <p>Tell us a little about what you need and an accountant will get back to you within one working day. The first consultation is free.</p>
+   <p><b>Office</b>Samora Avenue, Dar es Salaam, Tanzania</p>
+   <p><b>Phone / WhatsApp</b>+255 700 000 000</p>
+   <p><b>Email</b>info@imaraaccounting.co.tz</p>
+   <p><b>Hours</b>Monday to Friday, 8:00 – 17:00 · Saturday, 9:00 – 13:00</p>
+  </div>
+  <form onsubmit="event.preventDefault();this.querySelector('button').textContent='Thank you, we will contact you soon';">
+   <div class="row"><input type="text" placeholder="Full name" required><input type="tel" placeholder="Phone number" required></div>
+   <input type="email" placeholder="Email address">
+   <select><option>What do you need help with?</option><option>Bookkeeping & Accounting</option><option>Tax Planning & Compliance</option><option>Audit & Assurance</option><option>Business Registration</option><option>Business Consultancy</option><option>Payroll</option></select>
+   <textarea placeholder="Tell us a bit about your business"></textarea>
+   <button class="btn" type="submit">Send message</button>
+  </form>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <div class="f-grid">
+   <div><div class="logo" style="color:var(--cream);margin-bottom:10px">Imara<span>.</span> Accounting</div><p>Trusted accounting, tax and consultancy services for businesses across Tanzania.</p></div>
+   <div><h4>Services</h4><ul><li>Bookkeeping</li><li>Tax & Compliance</li><li>Audit</li><li>Consultancy</li></ul></div>
+   <div><h4>Company</h4><ul><li><a href="#about">About</a></li><li><a href="#team">Team</a></li><li><a href="#contact">Contact</a></li></ul></div>
+  </div>
+  <div class="copy">© 2026 Imara Accounting & Consultancy. All rights reserved.</div>
+ </div>
+</footer>
+
+<script>
+document.getElementById('burger').onclick=function(){document.getElementById('menu').classList.toggle('open')};
+document.querySelectorAll('#menu a').forEach(function(a){a.onclick=function(){document.getElementById('menu').classList.remove('open')}});
+</script>
+</body>
+</html>
